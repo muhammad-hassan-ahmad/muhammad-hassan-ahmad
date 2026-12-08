@@ -1,15 +1,20 @@
 <h1 align="center">Hi, I'm Muhammad Hassan 👋</h1>
 
-<h3 align="center">Technical Project Manager · Lead Laravel Developer · AI Integration Expert</h3>
+<h3 align="center">Founder of <a href="https://innovatorsolution.com/">Innovator Solution</a> · AI Automation Engineer · Forward-Deployed Engineer</h3>
+
+<p align="center"><i>I find the work that slows a business down, and I replace it with AI agents and automation that run in production.</i></p>
 
 <p align="center">
+  <a href="https://innovatorsolution.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Innovator%20Solution-innovatorsolution.com-1A56A0?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/hassan-tehseen/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:hassan.ahmad.tehseen@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Open%20To%20Work-Remote-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20For-AI%20Automation%20Projects-brightgreen?style=for-the-badge" />
   <img src="https://komarev.com/ghpvc/?username=muhammad-hassan-ahmad&style=for-the-badge&color=1A56A0" />
 </p>
 
@@ -17,34 +22,60 @@
 
 ### 🚀 About Me
 
-- 🏗️ **9+ years** building scalable full-stack web applications
-- 💼 Currently **Technical Project Manager** at [Code Foresight](https://codeforesight.com) — leading cross-functional teams of 8–12 engineers
-- 🤖 Experienced in **AI Agent development**, **LLM integrations**, and **OpenAI API** workflows
-- 🌍 Based in **Pakistan** · 100% Remote-ready
-- 🎯 Domains: **FinTech · HealthTech · AI SaaS · Document Management · Telecom**
+- 🏢 **Founder of [Innovator Solution](https://innovatorsolution.com/)**, an AI software and automation company. We build **AI agents, workflow automation, web platforms and mobile apps** for businesses in **Canada, the US and the UK**.
+- 🛰️ I work **forward-deployed**: I sit with the team, map the manual work, and ship agents and automations into the systems they already use. Then I stay until they run on their own.
+- 🤖 Day to day I work on **AI agents, LLM integrations (OpenAI, Claude), agentic coding with Claude Code**, and automation that runs on your own infrastructure.
+- 🧰 I build and **open-source my own AI tools and Claude Code skills**. See below.
+- 🏗️ **9+ years** shipping real products in **FinTech · HealthTech · AI SaaS · Document Management · Telecom**.
+- 🌍 Based in **Pakistan** · working remotely with teams worldwide.
+
+---
+
+### 🧪 Open-Source Skills & Tools I Built
+
+| Project | What it does |
+|---|---|
+| 🎬 **[ScriptReel](https://github.com/muhammad-hassan-ahmad/scriptreel)** | A Claude Code skill: **write a script, get a launch video.** A local AI voiceover checked word by word, word-timed captions, 3D models and music, rendered to MP4 on your own Mac. No subscriptions, nothing leaves your machine. |
+| 🎙️ **Local Voiceover** *(Claude Code skill)* | Human-sounding narration on the Mac's GPU, with a speech-to-text check on every line and pacing like a real speaker. |
+| 🛡️ **Repo Sentinel** *(my own security automation)* | An outside watchdog for my GitHub repos. It restores tampered branches, re-applies deleted rules and security settings, and alerts me on new access. |
+
+<p align="center"><img src="https://github.com/muhammad-hassan-ahmad/scriptreel/raw/main/docs/promo.gif" width="640" alt="ScriptReel promo, made with ScriptReel" /></p>
+
+---
+
+### 🤖 What I Automate
+
+- **AI agents** that handle real work: support, intake, document processing, reporting.
+- **Workflow automation** across CRMs, inboxes, spreadsheets and internal tools, so people stop copy-pasting.
+- **LLM features inside existing products:** chat, search, summarisation, classification.
+- **AI-assisted engineering:** Claude Code skills, guarded CI and repo security automation.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Backend**
+**AI & Automation**
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-191919?style=flat-square&logo=anthropic&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-LLM%20Workflows-1A56A0?style=flat-square)
+![MLX](https://img.shields.io/badge/MLX-On--device%20AI-000000?style=flat-square&logo=apple&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Build**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Frontend**
-
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**DevOps & Cloud**
+**Ship & Run**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
@@ -52,66 +83,29 @@
 ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**AI & Tools**
+---
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=github&logoColor=white)
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=flat-square&logo=jira&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+### 🌟 Products I've Helped Ship
+
+| Product | Domain | Link |
+|---|---|---|
+| **CloudRep** | AI Customer Support SaaS | [cloudrep.ai](https://www.cloudrep.ai/) |
+| **DocsHero** | Document Management SaaS 🇩🇪 | [docshero.de](https://docshero.de/en/) |
+| **SpendSafe** | FinTech / Kids Banking 🇨🇦 | [spendsafe.com](https://www.spendsafe.com/) |
+| **Telring** | Telecom Platform | [telring.com](https://telring.com/) |
+| **CareHubble** | HealthTech / Home Care | [Case Study](https://troontechnologies.com/work/carehubble/) |
+
+More of what we build at **[innovatorsolution.com](https://innovatorsolution.com/)**.
 
 ---
 
-### 🌟 Featured Projects
+### 📫 Let's Automate Something
 
-| Project | Domain | Stack | Link |
-|---|---|---|---|
-| **Telring** | Telecom Platform | Laravel · Vue.js · REST API | [telring.com](https://telring.com/) |
-| **DocsHero** | Document Management SaaS 🇩🇪 | Laravel · Vue.js · CI/CD | [docshero.de](https://docshero.de/en/) |
-| **SpendSafe** | FinTech / Kids Banking 🇨🇦 | Laravel · Vue.js · Mastercard API | [spendsafe.com](https://www.spendsafe.com/) |
-| **CloudRep** | AI Customer Support SaaS | Laravel · Vue.js · OpenAI | [cloudrep.ai](https://www.cloudrep.ai/) |
-| **CareHubble** | HealthTech / Home Care | Laravel · GraphQL · Vue.js | [Case Study](https://troontechnologies.com/work/carehubble/) |
-
----
-
-### 📊 My Stack at a Glance
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Laravel-9%2B%20Years-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-Expert-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/GraphQL-Production-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-EC2%20%7C%20RDS%20%7C%20S3-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20Agents-OpenAI%20Integrated-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-GitLab%20%7C%20Docker-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Projects%20Delivered-15%2B-1A56A0?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Remote%20Work-3%2B%20Years-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Teams%20Led-Up%20to%2012%20Engineers-orange?style=for-the-badge" />
-</p>
-
----
-
-### 💼 Work Experience Snapshot
-
-```
-Technical Project Manager    →  Code Foresight        (Jul 2023 – Present)
-TPM / Lead Engineer          →  Innovator Solution    (Aug 2022 – Jul 2023)
-Senior Software Engineer     →  Troon Technologies    (Sep 2021 – Aug 2022)
-Senior Software Engineer     →  Maqware Solutions     (Dec 2020 – Sep 2021)
-Full Stack Developer         →  CodeCradle Tech       (Oct 2018 – Nov 2020)
-Unity 2D/3D Developer        →  Appricot Studio       (Feb 2017 – Sep 2018)
-```
-
----
-
-### 📫 Let's Connect
-
+- 🌐 **Website:** [innovatorsolution.com](https://innovatorsolution.com/). Book a free strategy call there.
 - 💬 **WhatsApp:** +92 306 788 0705
 - 📧 **Email:** hassan.ahmad.tehseen@gmail.com
 - 🔗 **LinkedIn:** [linkedin.com/in/hassan-tehseen](https://www.linkedin.com/in/hassan-tehseen/)
 
 <p align="center">
-  <i>"Building products that scale, leading teams that deliver."</i>
+  <i>"If a person does it the same way every day, an agent should be doing it."</i>
 </p>
