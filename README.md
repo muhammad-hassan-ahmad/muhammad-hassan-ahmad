@@ -89,11 +89,11 @@
 
 | Product | Domain | Link |
 |---|---|---|
-| **CloudRep** | AI Customer Support SaaS | [cloudrep.ai](https://www.cloudrep.ai/) |
+| **CloudRep** | AI Customer Support SaaS 🇨🇦 | [cloudrep.ai](https://www.cloudrep.ai/) |
 | **DocsHero** | Document Management SaaS 🇩🇪 | [docshero.de](https://docshero.de/en/) |
 | **SpendSafe** | FinTech / Kids Banking 🇨🇦 | [spendsafe.com](https://www.spendsafe.com/) |
-| **Telring** | Telecom Platform | [telring.com](https://telring.com/) |
-| **CareHubble** | HealthTech / Home Care | [Case Study](https://troontechnologies.com/work/carehubble/) |
+| **Telring** | Telecom Platform 🌍 | [telring.com](https://telring.com/) |
+| **CareHubble** | HealthTech / Home Care 🇺🇸 | [Case Study](https://troontechnologies.com/work/carehubble/) |
 
 More of what we build at **[innovatorsolution.com](https://innovatorsolution.com/)**.
 
