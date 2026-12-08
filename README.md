@@ -26,7 +26,7 @@
 - 🛰️ I work **forward-deployed**: I sit with the team, map the manual work, and ship agents and automations into the systems they already use. Then I stay until they run on their own.
 - 🤖 Day to day I work on **AI agents, LLM integrations (OpenAI, Claude), agentic coding with Claude Code**, and automation that runs on your own infrastructure.
 - 🧰 I build and **open-source my own AI tools and Claude Code skills**. See below.
-- 🏗️ **9+ years** shipping real products in **FinTech · HealthTech · AI SaaS · Document Management · Telecom**.
+- 🏗️ **10+ years** shipping real products in **FinTech · HealthTech · AI SaaS · Document Management · Telecom**.
 - 🌍 Based in **Pakistan** · working remotely with teams worldwide.
 
 ---
