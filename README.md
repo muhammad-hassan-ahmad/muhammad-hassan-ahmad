@@ -89,6 +89,8 @@
 
 | Product | Domain | Link |
 |---|---|---|
+| **Nikahfied** | Matrimonial App · Web + Mobile 🌍 | [getnikahfied.com](https://getnikahfied.com/) |
+| **KAO (Premium Chinese Cuisine)** | Restaurant Website · DHA Lahore 🇵🇰 | [dineatkao.com](https://dineatkao.com/) |
 | **CloudRep** | AI Customer Support SaaS 🇨🇦 | [cloudrep.ai](https://www.cloudrep.ai/) |
 | **DocsHero** | Document Management SaaS 🇩🇪 | [docshero.de](https://docshero.de/en/) |
 | **SpendSafe** | FinTech / Kids Banking 🇨🇦 | [spendsafe.com](https://www.spendsafe.com/) |
