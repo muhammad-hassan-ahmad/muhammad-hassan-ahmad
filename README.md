@@ -36,6 +36,7 @@
 | Project | What it does |
 |---|---|
 | 🎬 **[ScriptReel](https://github.com/muhammad-hassan-ahmad/scriptreel)** | A Claude Code skill: **write a script, get a launch video.** A local AI voiceover checked word by word, word-timed captions, 3D models and music, rendered to MP4 on your own Mac. No subscriptions, nothing leaves your machine. |
+| 🛡️ **[SafeReach](https://github.com/muhammad-hassan-ahmad/safereach-linkedin)** | A Claude Code skill: **LinkedIn outreach on autopilot, without the ban.** Human-paced invites, personal notes and DMs, follow-ups, replies, call booking, company page posts and a daily report, all inside hard anti-ban limits. |
 | 🎙️ **Local Voiceover** *(Claude Code skill)* | Human-sounding narration on the Mac's GPU, with a speech-to-text check on every line and pacing like a real speaker. |
 | 🛡️ **Repo Sentinel** *(my own security automation)* | An outside watchdog for my GitHub repos. It restores tampered branches, re-applies deleted rules and security settings, and alerts me on new access. |
 
